@@ -38,6 +38,8 @@ export const COMPANY = {
   social: {
     facebook: 'https://www.facebook.com/AndrewHarveyLimited/',
     instagram: 'https://www.instagram.com/andrewharveylimited/',
+    linkedin: 'https://uk.linkedin.com/company/andrew-harvey-limited',
+    google: 'https://maps.app.goo.gl/PGPDBSHdLXvXnK7K6',
     yell: 'https://www.yell.com/biz/andrew-harvey-ltd-kendal-5107802/',
   },
 };
