@@ -36,16 +36,6 @@ export function BrandLogoLoader() {
           />
         </motion.div>
       </div>
-
-      {/* Animated loading bar */}
-      <div className="mt-5 w-36 h-1 bg-[#052334]/10 rounded-full overflow-hidden">
-        <motion.div
-          initial={{ x: '-100%' }}
-          animate={{ x: '100%' }}
-          transition={{ duration: 1, repeat: Infinity, ease: 'easeInOut' }}
-          className="w-1/2 h-full bg-gradient-to-r from-[#DF2626] via-[#F1B129] to-[#DF2626] rounded-full"
-        />
-      </div>
     </div>
   );
 }

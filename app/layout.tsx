@@ -52,10 +52,6 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
-  icons: {
-    icon: '/images/andrew-harvey-logo.avif',
-    apple: '/images/andrew-harvey-logo.avif',
-  },
   alternates: {
     canonical: 'https://www.andrewharveygroundworks.co.uk',
   },
