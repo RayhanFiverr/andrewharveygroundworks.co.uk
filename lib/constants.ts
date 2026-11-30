@@ -36,7 +36,9 @@ export const COMPANY = {
     'North Yorkshire',
   ],
   social: {
-    facebook: 'https://www.facebook.com/andrewharveygroundworks',
+    facebook: 'https://www.facebook.com/AndrewHarveyLimited/',
+    instagram: 'https://www.instagram.com/andrewharveylimited/',
+    yell: 'https://www.yell.com/biz/andrew-harvey-ltd-kendal-5107802/',
   },
 };
 
